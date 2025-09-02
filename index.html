@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Deh e Coca - Detalhamento Automotivo de Luxo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-white text-slate-800 antialiased overflow-x-hidden" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial;">
+    <!-- Cabeçalho fixo com navegação -->
+    <header id="mainHeader" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 ease-out">
+        <div class="absolute inset-0 bg-white/70 border-b border-slate-200/50 backdrop-blur-xl"></div>
+        <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <!-- Marca -->
+                <a href="#hero" class="flex items-center gap-3 group z-10">
+                    <div class="w-9 h-9 rounded-xl bg-slate-900 text-white grid place-items-center shadow-sm group-hover:scale-105 transition-transform duration-200"><span class="text-sm font-bold tracking-tighter">DC</span></div>
+                    <span class="text-xl font-semibold tracking-tight text-slate-900">Deh e Coca</span>
+                </a>
+                <!-- Navegação por seções -->
+                <nav class="hidden lg:flex items-center"><div class="flex items-center gap-1 bg-slate-100/80 rounded-full p-1.5 backdrop-blur">
+                    <a href="#hero" class="section-nav px-4 py-2 rounded-full text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors" data-section="hero">Início</a>
+                    <a href="#pas" class="section-nav px-4 py-2 rounded-full text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors" data-section="pas">A Solução</a>
+                    <a href="#about" class="section-nav px-4 py-2 rounded-full text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors" data-section="about">Nossa História</a>
+                    <a href="#servicos" class="section-nav px-4 py-2 rounded-full text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors" data-section="servicos">Serviços</a>
+                    <a href="#contato" class="section-nav px-4 py-2 rounded-full text-sm font-medium text-slate-700 hover:text-slate-900 transition-colors" data-section="contato">Contato</a>
+                </div></nav>
+                <!-- CTA -->
+                <div class="flex items-center gap-3"><a href="https://wa.me/5511974233910" target="_blank" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 text-white font-medium text-sm hover:bg-slate-800 transition-all duration-200 shadow-sm hover:shadow-md"><i data-lucide="message-circle" class="w-4 h-4"></i><span>Orçamento via WhatsApp</span></a><button id="mobileMenuBtn" class="lg:hidden p-2 rounded-xl hover:bg-slate-100 transition-colors"><i data-lucide="menu" class="w-5 h-5"></i></button></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div id="mobileMenu" class="fixed inset-0 z-40 lg:hidden transform translate-x-full transition-transform duration-300">
+      <div class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+      <div class="absolute right-0 top-0 h-full w-80 bg-white shadow-2xl"><div class="p-6"><div class="flex items-center justify-between mb-8"><div class="flex items-center gap-3"><div class="w-9 h-9 rounded-xl bg-slate-900 text-white grid place-items-center"><span class="text-sm font-bold tracking-tighter">DC</span></div><span class="text-xl font-semibold">Deh e Coca</span></div><button id="closeMobileMenu" class="p-2 rounded-xl hover:bg-slate-100"><i data-lucide="x" class="w-5 h-5"></i></button></div><nav class="space-y-2"><a href="#hero" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 font-medium transition-colors"><i data-lucide="home" class="w-5 h-5 text-slate-500"></i>Início</a><a href="#pas" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 font-medium transition-colors"><i data-lucide="sparkles" class="w-5 h-5 text-slate-500"></i>A Solução</a><a href="#about" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 font-medium transition-colors"><i data-lucide="users" class="w-5 h-5 text-slate-500"></i>Nossa História</a><a href="#servicos" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 font-medium transition-colors"><i data-lucide="car" class="w-5 h-5 text-slate-500"></i>Serviços</a><a href="#contato" class="mobile-nav-link flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-slate-50 font-medium transition-colors"><i data-lucide="map-pin" class="w-5 h-5 text-slate-500"></i>Contato</a></nav><div class="mt-8 pt-6 border-t border-slate-200"><a href="https://wa.me/5511974233910" target="_blank" class="flex items-center justify-center gap-3 px-4 py-3 rounded-xl bg-slate-900 text-white font-medium"><i data-lucide="message-circle" class="w-5 h-5"></i>Orçamento Rápido</a></div></div></div>
+    </div>
+
+    <main class="relative">
+        <!-- Hero -->
+        <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0"><div id="heroBase" class="absolute inset-0 scale-110" style="will-change: transform;">
+                <!-- Imagem de Luxo - Unsplash -->
+                <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=2107&q=80" alt="Carro de luxo estacionado com a luz refletindo em sua pintura impecável" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/60 to-transparent"></div>
+            </div></div>
+            <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center text-white">
+                <div class="max-w-4xl mx-auto">
+                    <div data-anim="fade-up" data-delay="100" class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-4 py-2 text-white text-sm font-medium mb-8 opacity-0 translate-y-8 transition-all duration-700 ease-out"><i data-lucide="award" class="w-4 h-4"></i><span>Detalhes que Definem a Perfeição</span></div>
+                    <h1 data-anim="fade-up" data-delay="200" class="text-6xl sm:text-7xl lg:text-8xl font-light tracking-tighter leading-tight mb-8 opacity-0 translate-y-8 transition-all duration-700 ease-out">Excelência em Cada <span class="block font-semibold">Detalhe.</span></h1>
+                    <p data-anim="fade-up" data-delay="300" class="text-xl sm:text-2xl text-slate-300 font-light leading-relaxed mb-12 max-w-3xl mx-auto opacity-0 translate-y-8 transition-all duration-700 ease-out">Elevamos o padrão do cuidado automotivo, combinando técnica artesanal e produtos premium para um resultado de showroom.</p>
+                    <div data-anim="fade-up" data-delay="400" class="flex flex-col sm:flex-row items-center justify-center gap-6 opacity-0 translate-y-8 transition-all duration-700 ease-out"><a href="#servicos" class="inline-flex items-center gap-3 bg-white text-slate-900 px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-slate-200 transition-all duration-300 shadow-2xl hover:shadow-white/20 transform hover:-translate-y-1"><span>Conheça Nossos Serviços</span><i data-lucide="arrow-right" class="w-5 h-5"></i></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção PAS -->
+        <section id="pas" class="relative py-32 bg-slate-50 overflow-hidden">
+            <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-20 max-w-3xl mx-auto">
+                    <h2 data-anim="fade-up" data-delay="100" class="text-5xl sm:text-6xl font-light tracking-tighter text-slate-900 mb-6 opacity-0 translate-y-8 transition-all duration-700 ease-out">Seu carro <span class="font-semibold text-slate-800">reflete o cuidado</span> que você tem?</h2>
+                    <p data-anim="fade-up" data-delay="200" class="text-xl text-slate-600 leading-relaxed opacity-0 translate-y-8 transition-all duration-700 ease-out">Com o tempo, até os melhores carros perdem o brilho. Nós entendemos essa frustração e temos a solução definitiva.</p>
+                </div>
+
+                <!-- P - Problema -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+                    <div data-anim="fade-right" class="opacity-0 translate-x-10 transition-all duration-700 ease-out">
+                        <!-- Imagem de Problema - Unsplash -->
+                        <img src="https://images.unsplash.com/photo-1545347922-5404d7c5da12?auto=format&fit=crop&w=1074&q=80" class="rounded-3xl shadow-2xl w-full h-full object-cover" alt="Interior de carro com poeira no painel">
+                    </div>
+                    <div data-anim="fade-left" class="opacity-0 -translate-x-10 transition-all duration-700 ease-out">
+                        <span class="text-sm font-semibold text-amber-600">O PROBLEMA</span>
+                        <h3 class="text-3xl font-semibold text-slate-800 mt-2 mb-4">O Desgaste é Inevitável.</h3>
+                        <p class="text-slate-600 leading-relaxed">A pintura perde o brilho para micro-riscos, o interior acumula sujeira e odores, e seu carro começa a parecer mais velho, perdendo o valor e o prazer de dirigir.</p>
+                    </div>
+                </div>
+
+                <!-- A - Agitação -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
+                    <div data-anim="fade-left" class="opacity-0 -translate-x-10 transition-all duration-700 ease-out lg:order-2">
+                        <!-- Imagem de Agitação - Unsplash -->
+                        <img src="https://images.unsplash.com/photo-1612824241517-34019a7396a3?auto=format&fit=crop&w=1170&q=80" class="rounded-3xl shadow-2xl w-full h-full object-cover" alt="Close-up de pintura de carro com marcas de redemoinho">
+                    </div>
+                    <div data-anim="fade-right" class="opacity-0 translate-x-10 transition-all duration-700 ease-out lg:order-1">
+                        <span class="text-sm font-semibold text-amber-600">A AGITAÇÃO</span>
+                        <h3 class="text-3xl font-semibold text-slate-800 mt-2 mb-4">A Desvalorização Acelera.</h3>
+                        <p class="text-slate-600 leading-relaxed">Ignorar esses sinais significa permitir que contaminantes causem danos permanentes na pintura e que manchas se tornem impossíveis de remover, afetando diretamente o valor e a sua satisfação com o veículo.</p>
+                    </div>
+                </div>
+
+                <!-- S - Solução -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div data-anim="fade-right" class="opacity-0 translate-x-10 transition-all duration-700 ease-out">
+                        <!-- Imagem de Solução - Unsplash -->
+                        <img src="https://images.unsplash.com/photo-1627572763264-1f591a2233e1?auto=format&fit=crop&w=1170&q=80" class="rounded-3xl shadow-2xl w-full h-full object-cover" alt="Profissional aplicando cera ou coating em carro de luxo">
+                    </div>
+                    <div data-anim="fade-left" class="opacity-0 -translate-x-10 transition-all duration-700 ease-out">
+                        <span class="text-sm font-semibold text-amber-600">A SOLUÇÃO</span>
+                        <h3 class="text-3xl font-semibold text-slate-800 mt-2 mb-4">Restauração e Proteção.</h3>
+                        <p class="text-slate-600 leading-relaxed mb-6">Nós resgatamos a beleza original do seu carro. Com técnicas profissionais e produtos de alta qualidade, removemos os danos do tempo e aplicamos uma camada de proteção que devolve o brilho espelhado e a vida ao seu veículo. É mais do que uma limpeza, é a restauração do seu investimento.</p>
+                        <a href="https://wa.me/5511974233910" target="_blank" class="inline-flex items-center gap-3 bg-slate-900 text-white px-8 py-4 rounded-2xl font-semibold text-lg hover:bg-slate-800 transition-all duration-300 shadow-lg hover:shadow-slate-400/20 transform hover:-translate-y-1"><span>Solicite um Orçamento</span><i data-lucide="arrow-right" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sobre -->
+        <section id="about" class="relative py-32 bg-white overflow-hidden">
+            <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div data-anim="fade-left" data-delay="100" class="inline-flex items-center gap-2 bg-slate-100 text-slate-700 rounded-full px-4 py-2 text-sm font-medium mb-6 opacity-0 -translate-x-10 transition-all duration-700 ease-out"><i data-lucide="user" class="w-4 h-4"></i><span>Nossa História</span></div>
+                        <h2 data-anim="fade-left" data-delay="200" class="text-5xl sm:text-6xl font-light tracking-tighter text-slate-900 mb-6 opacity-0 -translate-x-10 transition-all duration-700 ease-out">Mais de 22 anos de <span class="font-semibold text-slate-800">experiência e dedicação.</span></h2>
+                        <p data-anim="fade-left" data-delay="300" class="text-xl text-slate-600 leading-relaxed mb-8 opacity-0 -translate-x-10 transition-all duration-700 ease-out">Nossa jornada começou com uma paixão por carros que virou profissão. Com 14 anos de experiência em estética automotiva e 4 anos de negócio próprio, a Deh e Coca é a realização de um sonho. Somos uma empresa familiar que coloca cuidado e excelência em cada serviço, tratando seu carro como se fosse nosso.</p>
+                    </div>
+                    <div class="relative"><div data-anim="fade-right" data-delay="200" class="relative opacity-0 translate-x-10 transition-all duration-700 ease-out">
+                        <!-- Imagem Sobre - Unsplash -->
+                        <img src="https://images.unsplash.com/photo-1626834496929-845a473f323e?auto=format&fit=crop&w=1170&q=80" alt="Mãos de um profissional limpando detalhadamente o interior de couro de um carro" class="w-full h-96 lg:h-[500px] object-cover rounded-3xl shadow-2xl">
+                    </div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços -->
+        <section id="servicos" class="relative py-32 bg-slate-50 overflow-hidden">
+            <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <div data-anim="fade-up" data-delay="100" class="inline-flex items-center gap-2 bg-amber-100 text-amber-800 rounded-full px-4 py-2 text-sm font-medium mb-6 opacity-0 translate-y-8 transition-all duration-700 ease-out"><i data-lucide="car" class="w-4 h-4"></i><span>Nossos Serviços</span></div>
+                    <h2 data-anim="fade-up" data-delay="200" class="text-5xl sm:text-6xl font-light tracking-tighter mb-6 opacity-0 translate-y-8 transition-all duration-700 ease-out">Do Básico ao Especializado</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div data-anim="fade-up" data-delay="200" class="bg-white rounded-3xl overflow-hidden border border-slate-200 hover:shadow-2xl transition-all duration-500 opacity-0 translate-y-8"><img src="https://images.unsplash.com/photo-1603565809117-0bda66874ceb?auto=format&fit=crop&w=870&q=80" class="h-48 w-full object-cover" alt="Interior de carro limpo e aspirado"><div class="p-6"><h3 class="text-xl font-semibold text-slate-900 mb-2">Higienização Interna</h3><p class="text-slate-600 text-sm">Limpeza profunda de bancos, carpetes, teto e painéis para renovar o interior do seu veículo.</p></div></div>
+                    <div data-anim="fade-up" data-delay="300" class="bg-white rounded-3xl overflow-hidden border border-slate-200 hover:shadow-2xl transition-all duration-500 opacity-0 translate-y-8"><img src="https://images.unsplash.com/photo-1616422285623-13ff01621935?auto=format&fit=crop&w=1170&q=80" class="h-48 w-full object-cover" alt="Close-up de um carro de luxo, limpo e detalhado"><div class="p-6"><h3 class="text-xl font-semibold text-slate-900 mb-2">Polimento e Cristalização</h3><p class="text-slate-600 text-sm">Remoção de riscos e imperfeições para restaurar o brilho de carro novo com proteção.</p></div></div>
+                    <div data-anim="fade-up" data-delay="400" class="bg-white rounded-3xl overflow-hidden border border-slate-200 hover:shadow-2xl transition-all duration-500 opacity-0 translate-y-8"><img src="https://images.unsplash.com/photo-1587422734481-8210ac95294a?auto=format&fit=crop&w=870&q=80" class="h-48 w-full object-cover" alt="Carro sendo lavado com espuma"><div class="p-6"><h3 class="text-xl font-semibold text-slate-900 mb-2">Lavagens Simples e Completa</h3><p class="text-slate-600 text-sm">Da lavagem rápida à detalhada com cera para uma proteção extra.</p></div></div>
+                    <div data-anim="fade-up" data-delay="500" class="bg-white rounded-3xl overflow-hidden border border-slate-200 hover:shadow-2xl transition-all duration-500 opacity-0 translate-y-8"><img src="https://images.unsplash.com/photo-1621451374618-b2a436b79b29?auto=format&fit=crop&w=870&q=80" class="h-48 w-full object-cover" alt="Motor de carro limpo e detalhado"><div class="p-6"><h3 class="text-xl font-semibold text-slate-900 mb-2">Limpeza de Motor</h3><p class="text-slate-600 text-sm">Limpeza técnica e segura dos componentes do motor que valoriza o veículo.</p></div></div>
+                    <div data-anim="fade-up" data-delay="600" class="bg-white rounded-3xl overflow-hidden border border-slate-200 hover:shadow-2xl transition-all duration-500 opacity-0 translate-y-8"><img src="https://images.unsplash.com/photo-1542823528-a247656d2527?auto=format&fit=crop&w=870&q=80" class="h-48 w-full object-cover" alt="Carro em uma enchente"><div class="p-6"><h3 class="text-xl font-semibold text-slate-900 mb-2">Recuperação de Enchente</h3><p class="text-slate-600 text-sm">Serviço especializado de higienização e desmontagem para recuperar veículos afetados.</p></div></div>
+                    <div data-anim="fade-up" data-delay="700" class="bg-white rounded-3xl overflow-hidden border border-slate-200 hover:shadow-2xl transition-all duration-500 opacity-0 translate-y-8"><img src="https://images.unsplash.com/photo-1551431804-9d505cbf2c8f?auto=format&fit=crop&w=870&q=80" class="h-48 w-full object-cover" alt="Volante de carro esportivo"><div class="p-6"><h3 class="text-xl font-semibold text-slate-900 mb-2">Troca de Volantes</h3><p class="text-slate-600 text-sm">Realizamos a substituição e instalação de volantes para renovar o interior do seu carro.</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="relative py-32 bg-white overflow-hidden">
+            <div class="relative max-w-7xl mx-auto px-6 lg:px-8"><div class="text-center mb-16"><div data-anim="fade-up" data-delay="100" class="inline-flex items-center gap-2 bg-amber-100 text-amber-800 rounded-full px-4 py-2 text-sm font-medium mb-6 opacity-0 translate-y-8 transition-all duration-700 ease-out"><i data-lucide="phone" class="w-4 h-4"></i><span>Fale Conosco</span></div><h2 data-anim="fade-up" data-delay="200" class="text-5xl sm:text-6xl font-light tracking-tighter text-slate-900 mb-6 opacity-0 translate-y-8 transition-all duration-700 ease-out">Agende seu Horário</h2><p data-anim="fade-up" data-delay="300" class="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed opacity-0 translate-y-8 transition-all duration-700 ease-out">Entre em contato, solicite um orçamento e agende a retirada do seu veículo. Simples e prático!</p></div><div class="grid grid-cols-1 lg:grid-cols-3 gap-10 items-start"><div data-anim="fade-right" data-delay="200" class="lg:col-span-1 opacity-0 translate-x-10 transition-all duration-700 ease-out space-y-8">
+                <div class="bg-white rounded-3xl p-6 shadow-xl border border-slate-100"><h3 class="text-lg font-semibold tracking-tight text-slate-800 mb-4">Nossos Contatos</h3><div class="space-y-4"><a href="tel:5511974233910" class="group flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-slate-100 text-slate-800 grid place-items-center"><i data-lucide="phone" class="w-5 h-5"></i></div><span class="font-medium text-slate-700 group-hover:text-slate-900 transition-colors">(11) 9.7423-3910</span></a><a href="tel:5511997876569" class="group flex items-center gap-3"><div class="w-10 h-10 rounded-full bg-slate-100 text-slate-800 grid place-items-center"><i data-lucide="phone" class="w-5 h-5"></i></div><span class="font-medium text-slate-700 group-hover:text-slate-900 transition-colors">(11) 9.9787-6569</span></a></div></div>
+                <div class="bg-white rounded-3xl p-6 shadow-xl border border-slate-100"><h3 class="text-lg font-semibold tracking-tight text-slate-800 mb-4">Nosso Endereço</h3><div class="flex items-start gap-3"><div class="w-10 h-10 rounded-full bg-slate-100 text-slate-800 grid place-items-center flex-shrink-0"><i data-lucide="map-pin" class="w-5 h-5"></i></div><p class="font-medium text-slate-700">Av. Nossa Senhora do Loreto, n° 355<br>Vila Medeiros, São Paulo - SP</p></div></div>
+            </div><div data-anim="fade-left" data-delay="250" class="lg:col-span-2 opacity-0 -translate-x-10 transition-all duration-700 ease-out"><div class="rounded-3xl overflow-hidden shadow-xl border border-slate-100"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.509831776993!2d-46.59218688502383!3d-23.47796598472421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce551100ffffff%3A0x6b0c6a5a3a4b3b5e!2sAv.%20Nossa%20Sra.%20do%20Loreto%2C%20355%20-%20Vila%20Medeiros%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2002219-000!5e0!3m2!1spt-BR!2sbr!4v1678886400000!5m2!1spt-BR!2sbr" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de localização da Deh e Coca"></iframe></div></div></div></div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-slate-900 text-slate-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14"><div class="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left"><div><a href="#hero" class="flex items-center justify-center md:justify-start gap-3 mb-4"><div class="w-9 h-9 rounded-xl bg-white text-slate-900 grid place-items-center shadow-sm"><span class="text-sm font-bold tracking-tighter">DC</span></div><span class="text-lg font-semibold tracking-tight text-white">Deh e Coca Estética Automotiva</span></a><p class="text-slate-400 leading-relaxed max-w-sm">Elevando o padrão de cuidado automotivo na Vila Medeiros.</p></div><div class="text-sm text-slate-400"><div class="mb-2">© <span id="year"></span> Deh e Coca. Todos os direitos reservados.</div></div></div></div>
+    </footer>
+
+    <!-- Botão WhatsApp Flutuante -->
+    <a href="https://wa.me/5511974233910?text=Olá,%20gostaria%20de%20fazer%20um%20orçamento." target="_blank" rel="noopener noreferrer" aria-label="Fale conosco no WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-emerald-500 rounded-full flex items-center justify-center text-white shadow-lg hover:bg-emerald-600 hover:scale-110 transition-all duration-300"><i data-lucide="message-circle" class="w-8 h-8"></i></a>
+    
+    <!-- Scripts -->
+    <script>
+      const $ = (sel, scope=document) => scope.querySelector(sel);
+      const $$ = (sel, scope=document) => Array.from(scope.querySelectorAll(sel));
+      document.addEventListener('DOMContentLoaded', () => {
+        if (window.lucide) lucide.createIcons();
+        $('#year').textContent = new Date().getFullYear();
+        const mobileMenu = $('#mobileMenu'), mobileBtn = $('#mobileMenuBtn'), mobileClose = $('#closeMobileMenu'), mobileLinks = $$('.mobile-nav-link');
+        const toggleMobile = (open) => { mobileMenu.style.transform = open ? 'translateX(0)' : 'translateX(100%)'; document.body.style.overflow = open ? 'hidden' : ''; };
+        mobileBtn?.addEventListener('click', () => toggleMobile(true));
+        mobileClose?.addEventListener('click', () => toggleMobile(false));
+        mobileMenu?.addEventListener('click', (e) => { if (e.target === mobileMenu.firstElementChild) toggleMobile(false); });
+        mobileLinks.forEach(l => l.addEventListener('click', () => toggleMobile(false)));
+        const header = $('#mainHeader'), headerHeight = () => header?.offsetHeight || 0;
+        $$('a[href^="#"]').forEach(link => { link.addEventListener('click', (e) => { const id = link.getAttribute('href'); const target = $(id); if (!target || id === '#') return; e.preventDefault(); window.scrollTo({ top: target.getBoundingClientRect().top + window.pageYOffset - headerHeight() + 1, behavior: 'smooth' }); }); });
+        const onScrollHeader = () => { header.classList.toggle('shadow-md', window.scrollY > 10); };
+        window.addEventListener('scroll', onScrollHeader, { passive: true });
+        const io = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { const el = entry.target; const delay = parseInt(el.dataset.delay || '0', 10); setTimeout(() => { el.style.opacity = 1; el.style.transform = 'none'; }, delay); io.unobserve(el); } }); }, { threshold: 0.1 });
+        $$('[data-anim]').forEach(el => io.observe(el));
+        const parallaxMap = [ { el: $('#heroBase'), factor: 0.2 } ].filter(p => p.el);
+        const onParallax = () => { const y = window.scrollY; parallaxMap.forEach(({ el, factor }) => { el.style.transform = `translate3d(0, ${y * factor}px, 0) scale(1.1)`; }); };
+        window.addEventListener('scroll', onParallax, { passive: true });
+        const sections = ['hero','pas','about','servicos','contato'].map(id => ({ id, el: $(`#${id}`)})).filter(s => s.el);
+        const navItems = $$('.section-nav');
+        const activateNav = (id) => { navItems.forEach(a => { a.classList.toggle('bg-white', a.dataset.section === id); a.classList.toggle('shadow-sm', a.dataset.section === id); }); };
+        const ioSections = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) { activateNav(entry.target.id); } }); }, { rootMargin: `-${headerHeight()}px 0px -60% 0px` });
+        sections.forEach(s => ioSections.observe(s.el));
+      });
+    </script>
+</body>
+</html>
